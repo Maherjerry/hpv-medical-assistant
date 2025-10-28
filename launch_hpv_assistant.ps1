@@ -4,7 +4,7 @@
 Write-Host "Starting HPV Medical Assistant..." -ForegroundColor Green
 
 # Set API key
-$env:OPENAI_API_KEY="insert-api-key-here"
+$env:OPENAI_API_KEY="insert-apikey-here"
 Write-Host "API Key configured" -ForegroundColor Green
 
 # Activate virtual environment
