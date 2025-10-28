@@ -7,11 +7,11 @@ An intelligent medical chatbot developed at **MRC Unit The Gambia at LSHTM** to 
 The HPV Medical Assistant is like having a medical expert available 24/7. Simply ask questions about HPV, and the chatbot provides clear, evidence-based answers drawn from 11 peer-reviewed research papers. Every answer includes citations so you can verify the information.
 
 ### When You First Launch
-![HPV Assistant Launch Screen](images/chatbot_launch.png)
+![HPV Assistant Launch Screen](https://github.com/Maherjerry/hpv-medical-assistant/blob/main/document-chat-rag/images/chatbot_launch.png)
 *The chatbot welcomes you with quick-access buttons for common questions*
 
 ### During Use
-![HPV Assistant In Use](images/chatbot_usage.png)
+![HPV Assistant In Use](https://github.com/Maherjerry/hpv-medical-assistant/blob/main/document-chat-rag/images/chatbot_usage.png)
 *The system shows which documents it's using and provides precise, cited answers*
 
 ## Project Structure
