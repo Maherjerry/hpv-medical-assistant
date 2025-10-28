@@ -2,7 +2,7 @@
 echo Starting HPV Medical Assistant...
 
 REM Set API key
-set OPENAI_API_KEY=insert-api-key-here
+set OPENAI_API_KEY="insert-api-key-here"
 echo API Key configured
 
 REM Activate virtual environment
